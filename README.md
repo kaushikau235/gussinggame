@@ -28,6 +28,7 @@ STEP 6
 Execute the program using runserver command.
 
 PROGRAM:
+
 <img width="457" height="843" alt="Screenshot 2026-12-08 153308" src="https://github.com/user-attachments/assets/a6d2dad8-241b-4ba2-b47d-9eee2cdb01b8" />
 
 <img width="285" height="905" alt="Screenshot 2026-12-08 153249" src="https://github.com/user-attachments/assets/da064203-5d96-40cb-800b-44ad4070d955" />
