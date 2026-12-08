@@ -1,8 +1,8 @@
-EX-04 Slot Time Table using CSS and HTML
+EX- NUMBER GUSSING GAME
 
 AIM
 
-To write a html webpage page to display your slot timetable.
+To create a Number Gussing Game in VS code
 
 ALGORITHM
 
@@ -27,12 +27,20 @@ Add your course schedule using table tag.
 STEP 6
 Execute the program using runserver command.
 
-PROGRAM
+PROGRAM:
+<img width="457" height="843" alt="Screenshot 2026-12-08 153308" src="https://github.com/user-attachments/assets/a6d2dad8-241b-4ba2-b47d-9eee2cdb01b8" />
 
-OUTPUT
+<img width="285" height="905" alt="Screenshot 2026-12-08 153249" src="https://github.com/user-attachments/assets/da064203-5d96-40cb-800b-44ad4070d955" />
+
+<img width="755" height="618" alt="Screenshot 2026-12-08 153230" src="https://github.com/user-attachments/assets/82ec98fe-8a80-4efd-97ff-0c1f65096092" />
+
+
+OUTPUT:
+<img width="1152" height="864" alt="watermarked_img_11035483208399395863" src="https://github.com/user-attachments/assets/76ae54b4-4e24-4ac0-9df2-8db6cb6de9d2" />
+
 
 RESULT
 
-The program for creating slot timetable using basic HTML tags is executed successfully.
+The program for creating Number Gussing Name using basic HTML tags is executed successfully.
 
 
